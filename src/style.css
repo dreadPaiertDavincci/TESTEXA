@@ -1,0 +1,133 @@
+:root {
+    --primary: #000000;
+    --bg: #ffffff;
+    --card: #ffffff;
+    --text: #002658;
+    --danger: #ef4444;
+    --success: #22c55e;
+  }
+  
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    overflow-x: hidden;
+    font-family: "Cairo", sans-serif;
+  }
+  
+  .header-bar {
+    width: 100%;
+    padding: 16px;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    border-bottom: 5px solid #031c40;
+  }
+  
+  .logo-holder {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .logo-img {
+    width: 48px;
+    height: 48px;
+  }
+  
+  .logo-title {
+    font-size: 1.25rem;
+    font-weight: bold;
+    color: var(--primary);
+  }
+  
+  .container {
+    width: min(800px, 92%);
+    margin: 30px auto;
+  }
+  
+  .card {
+    background: var(--card);
+    padding: 20px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #000000;
+  }
+  
+  .question-text {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+  }
+  
+  .options {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 12px;
+  }
+  
+  .option {
+    background: #d9e6ff;
+    border: 1px solid #000000;
+    padding: 14px;
+    border-radius: 12px;
+    cursor: pointer;
+    display: flex;
+    gap: 10px;
+  }
+  
+  .option.selected {
+    border-color: var(--primary);
+    background: #7b9dd1;
+  }
+  
+  .actions {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+  }
+  
+  .btn {
+    background:green ;
+    padding: 12px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: #d7d8da;
+  }
+  
+  .btn.secondary {
+    background: transparent;
+    color: var(--text);
+    border: 1px solid #334155;
+  }
+  
+  .btn.big {
+    padding: 14px 26px;
+  }
+  
+  .bad {
+    color: var(--danger);
+    font-weight: bold;
+  }
+  
+  .good {
+    color: var(--success);
+    font-weight: bold;
+  }
+  
+  .progress {
+    background: #ff1616;
+    height: 14px;
+    border-radius: 50px;
+    margin-bottom: 12px;
+  }
+  
+  .bar {
+    height: 100%;
+    background: green; 
+    border-radius: 50px;
+    transition: width .3s;
+  }
+  
