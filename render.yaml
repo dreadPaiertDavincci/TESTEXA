@@ -1,0 +1,8 @@
+services:
+  - type: static
+    name: TESTEXA
+    rootDir: ./
+    buildCommand: "npm install && npm run build"
+    staticPublishPath: "dist"
+    envVars:
+      NODE_VERSION: "22.12.0"
